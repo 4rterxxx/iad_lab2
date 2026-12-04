@@ -1,0 +1,4 @@
+__pycache__/
+data/mnist/
+*.zip
+data/
